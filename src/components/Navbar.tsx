@@ -80,14 +80,14 @@ function Navbar() {
         {/* LOGO */}
 
         <h1
-          className="
-          text-3xl
-          font-extrabold
-          text-cyan-400
-          "
-        >
-          Jishad.dev
-        </h1>
+  className="
+  text-3xl
+  font-extrabold
+  text-cyan-400
+  "
+>
+  MJ
+</h1>
 
 
 
